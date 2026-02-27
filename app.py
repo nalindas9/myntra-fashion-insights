@@ -9,7 +9,7 @@ st.markdown("Analysing 44,000+ products to uncover hidden shopping patterns")
 
 @st.cache_data
 def load_and_process():
-    df = pd.read_csv("/Volumes/Nalin-Seagate-HDD/IITD/Computer_Vision_Fashion/dataset/fashion-dataset/fashion-dataset/styles.csv", encoding='unicode_escape', on_bad_lines='skip')
+    df = pd.read_csv("styles.csv", encoding='unicode_escape', on_bad_lines='skip')
     df.columns = df.columns.str.strip()
     categorical_cols = ["gender", "masterCategory", "subCategory",
                         "articleType", "baseColour", "season", "usage"]
